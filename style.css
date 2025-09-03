@@ -1,0 +1,39 @@
+:root {
+    --cor-principal: #333;
+    --cor-secundaria: #555;
+    --cor-texto: #fff;
+    --fonte-principal: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fonte-principal);
+    background-color: #f4f4f4; /* Cor de fundo */
+}
+
+/* Ponto de Conflito 1 */
+h2 {
+    color: blue;
+    padding-bottom: 10px;
+}
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto);
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: bold;
+}
